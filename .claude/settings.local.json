@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\BRRRRRRR\\\\INVITACIONES WEB\\\\MODELOS DESPLEGADOS\\\\Boda\\\\2-verde-limberth-julia\\\\src *)",
+      "Bash(dir C:\\\\BRRRRRRR\\\\INVITACIONES WEB\\\\MODELOS DESPLEGADOS\\\\Boda\\\\2-verde-limberth-julia\\\\src\\\\pages *)"
+    ]
+  }
+}
